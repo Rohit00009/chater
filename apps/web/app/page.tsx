@@ -8,7 +8,7 @@ export default function Home() {
     <div
       style={{
         height: "100vh",
-        width: "100vw",
+        width: "100%",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
@@ -23,10 +23,7 @@ export default function Home() {
           flexDirection: "column",
         }}
       >
-        <TextInput
-          size="primary"
-          placeholder="room Id"
-        />
+        <TextInput size="primary" placeholder="room Id" />
         <button
           onClick={() => {
             router.push("/chat/123");
